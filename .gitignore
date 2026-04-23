@@ -1,0 +1,17 @@
+# Binaires et objets
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+
+# Fichiers de projet temporaires
+*.~*
+*.local
+*.identcache
+*.dsk
+*.projdata
+
+# Historique et options
+__history/
+__recovery/
