@@ -1,0 +1,10 @@
+[
+  {"source": "Début", "cible": "Saisie", "valeur": 1},
+  {"source": "Saisie", "cible": "Validation", "valeur": 1},
+  {"source": "Validation", "cible": "Accepté ?", "valeur": 1},
+  {"source": "Accepté ?", "cible": "Traitement", "valeur": 1},
+  {"source": "Accepté ?", "cible": "Rejet", "valeur": 1},
+  {"source": "Traitement", "cible": "Archivage", "valeur": 1},
+  {"source": "Rejet", "cible": "Saisie", "valeur": 1},
+  {"source": "Archivage", "cible": "Fin", "valeur": 1}
+]

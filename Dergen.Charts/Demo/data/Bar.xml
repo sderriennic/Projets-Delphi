@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne produit="Logiciels" T1="120" T2="135" T3="150" T4="180"/>
+  <ligne produit="Services" T1="80" T2="85" T3="95" T4="100"/>
+  <ligne produit="Matériel" T1="60" T2="55" T3="70" T4="90"/>
+</donnees>

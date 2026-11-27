@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Monde">
+  <n nom="Europe">
+    <n nom="France" valeur="67"/>
+    <n nom="Allemagne" valeur="83"/>
+    <n nom="Espagne" valeur="48"/>
+    <n nom="Italie" valeur="59"/>
+  </n>
+  <n nom="Asie">
+    <n nom="Chine" valeur="140"/>
+    <n nom="Inde" valeur="140"/>
+    <n nom="Japon" valeur="124"/>
+  </n>
+  <n nom="Amérique">
+    <n nom="États-Unis" valeur="33"/>
+    <n nom="Brésil" valeur="21"/>
+    <n nom="Mexique" valeur="13"/>
+  </n>
+  <n nom="Afrique">
+    <n nom="Nigeria" valeur="22"/>
+    <n nom="Égypte" valeur="11"/>
+  </n>
+</n>

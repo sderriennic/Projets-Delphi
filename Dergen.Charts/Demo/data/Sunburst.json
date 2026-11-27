@@ -1,0 +1,52 @@
+{
+  "nom": "Budget",
+  "enfants": [
+    {
+      "nom": "Personnel",
+      "enfants": [
+        {
+          "nom": "Salaires",
+          "valeur": 400
+        },
+        {
+          "nom": "Formation",
+          "valeur": 40
+        },
+        {
+          "nom": "Primes",
+          "valeur": 60
+        }
+      ]
+    },
+    {
+      "nom": "Fonctionnement",
+      "enfants": [
+        {
+          "nom": "Loyers",
+          "valeur": 120
+        },
+        {
+          "nom": "Énergie",
+          "valeur": 45
+        },
+        {
+          "nom": "Fournitures",
+          "valeur": 30
+        }
+      ]
+    },
+    {
+      "nom": "Investissement",
+      "enfants": [
+        {
+          "nom": "Matériel",
+          "valeur": 150
+        },
+        {
+          "nom": "Logiciels",
+          "valeur": 80
+        }
+      ]
+    }
+  ]
+}

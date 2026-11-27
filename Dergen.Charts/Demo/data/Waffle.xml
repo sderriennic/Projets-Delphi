@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne appareil="Mobile" part="54"/>
+  <ligne appareil="Ordinateur" part="33"/>
+  <ligne appareil="Tablette" part="9"/>
+  <ligne appareil="Autres" part="4"/>
+</donnees>

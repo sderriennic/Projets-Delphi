@@ -1,0 +1,9 @@
+[
+  {"cause": "Mauvais réglage", "incidents": 128},
+  {"cause": "Panne capteur", "incidents": 74},
+  {"cause": "Erreur de saisie", "incidents": 45},
+  {"cause": "Usure outil", "incidents": 31},
+  {"cause": "Coupure réseau", "incidents": 19},
+  {"cause": "Poussière", "incidents": 11},
+  {"cause": "Autres", "incidents": 9}
+]

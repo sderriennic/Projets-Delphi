@@ -1,0 +1,48 @@
+{
+  "nom": "Énergie",
+  "enfants": [
+    {
+      "nom": "Électricité",
+      "enfants": [
+        {
+          "nom": "Nucléaire",
+          "valeur": 280
+        },
+        {
+          "nom": "Renouvelables",
+          "valeur": 110
+        },
+        {
+          "nom": "Gaz",
+          "valeur": 90
+        }
+      ]
+    },
+    {
+      "nom": "Chaleur",
+      "enfants": [
+        {
+          "nom": "Gaz",
+          "valeur": 120
+        },
+        {
+          "nom": "Bois",
+          "valeur": 40
+        }
+      ]
+    },
+    {
+      "nom": "Transport",
+      "enfants": [
+        {
+          "nom": "Pétrole",
+          "valeur": 200
+        },
+        {
+          "nom": "Biocarburants",
+          "valeur": 20
+        }
+      ]
+    }
+  ]
+}

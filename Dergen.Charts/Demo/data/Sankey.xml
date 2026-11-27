@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne source="Charbon" cible="Électricité" valeur="60"/>
+  <ligne source="Gaz" cible="Électricité" valeur="90"/>
+  <ligne source="Gaz" cible="Chaleur" valeur="120"/>
+  <ligne source="Nucléaire" cible="Électricité" valeur="280"/>
+  <ligne source="Renouvelables" cible="Électricité" valeur="110"/>
+  <ligne source="Renouvelables" cible="Chaleur" valeur="40"/>
+  <ligne source="Électricité" cible="Industrie" valeur="150"/>
+  <ligne source="Électricité" cible="Résidentiel" valeur="170"/>
+  <ligne source="Chaleur" cible="Industrie" valeur="70"/>
+  <ligne source="Chaleur" cible="Résidentiel" valeur="90"/>
+</donnees>

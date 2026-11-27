@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flux>
+  <lien><source>Charbon</source><cible>Electricité</cible><valeur>60</valeur></lien>
+  <lien><source>Gaz</source><cible>Electricité</cible><valeur>90</valeur></lien>
+  <lien><source>Gaz</source><cible>Chaleur</cible><valeur>120</valeur></lien>
+  <lien><source>Nucléaire</source><cible>Electricité</cible><valeur>280</valeur></lien>
+  <lien><source>Renouvelables</source><cible>Electricité</cible><valeur>110</valeur></lien>
+  <lien><source>Renouvelables</source><cible>Chaleur</cible><valeur>40</valeur></lien>
+  <lien><source>Electricité</source><cible>Industrie</cible><valeur>150</valeur></lien>
+  <lien><source>Electricité</source><cible>Résidentiel</cible><valeur>170</valeur></lien>
+  <lien><source>Chaleur</source><cible>Industrie</cible><valeur>70</valeur></lien>
+  <lien><source>Chaleur</source><cible>Résidentiel</cible><valeur>90</valeur></lien>
+</flux>

@@ -1,0 +1,13 @@
+﻿id;parent;nom;valeur
+1;;Budget;
+2;1;Personnel;
+3;2;Salaires;400
+4;2;Formation;40
+5;2;Primes;60
+6;1;Fonctionnement;
+7;6;Loyers;120
+8;6;Énergie;45
+9;6;Fournitures;30
+10;1;Investissement;
+11;10;Matériel;150
+12;10;Logiciels;80

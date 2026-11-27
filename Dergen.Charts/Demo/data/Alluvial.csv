@@ -1,0 +1,10 @@
+﻿source,cible,valeur
+Écoles,Licence,400
+Écoles,BTS,250
+Licence,Master,220
+Licence,Emploi,150
+BTS,Emploi,190
+BTS,Licence pro,60
+Master,Emploi,180
+Master,Doctorat,30
+Licence pro,Emploi,55

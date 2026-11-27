@@ -1,0 +1,13 @@
+[
+  {"ensembles": "Delphi", "effectif": 12},
+  {"ensembles": "SQL", "effectif": 9},
+  {"ensembles": "Web", "effectif": 14},
+  {"ensembles": "Python", "effectif": 7},
+  {"ensembles": "Delphi+SQL", "effectif": 8},
+  {"ensembles": "SQL+Web", "effectif": 6},
+  {"ensembles": "Delphi+Web", "effectif": 3},
+  {"ensembles": "SQL+Python", "effectif": 4},
+  {"ensembles": "Web+Python", "effectif": 5},
+  {"ensembles": "Delphi+SQL+Web", "effectif": 5},
+  {"ensembles": "SQL+Web+Python", "effectif": 2}
+]

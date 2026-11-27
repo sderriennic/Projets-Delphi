@@ -1,0 +1,10 @@
+[
+  { "pays": "France", "ca": 820.5 },
+  { "pays": "Allemagne", "ca": 910.2 },
+  { "pays": "Espagne", "ca": 540 },
+  { "pays": "Italie", "ca": 610.8 },
+  { "pays": "Belgique", "ca": 230 },
+  { "pays": "Suisse", "ca": 280.4 },
+  { "pays": "Portugal", "ca": 150 },
+  { "pays": "Pays-Bas", "ca": 330.7 }
+]

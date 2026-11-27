@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne source="Alice" cible="Bruno" valeur="3"/>
+  <ligne source="Alice" cible="Claire" valeur="2"/>
+  <ligne source="Bruno" cible="David" valeur="4"/>
+  <ligne source="Claire" cible="David" valeur="1"/>
+  <ligne source="David" cible="Emma" valeur="5"/>
+  <ligne source="Emma" cible="Alice" valeur="2"/>
+  <ligne source="Bruno" cible="Emma" valeur="1"/>
+  <ligne source="Claire" cible="Félix" valeur="3"/>
+  <ligne source="Félix" cible="Emma" valeur="2"/>
+  <ligne source="Gaëlle" cible="Alice" valeur="1"/>
+</donnees>

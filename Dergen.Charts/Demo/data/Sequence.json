@@ -1,0 +1,8 @@
+[
+  {"source": "Client", "cible": "Serveur", "valeur": 1},
+  {"source": "Serveur", "cible": "Base", "valeur": 1},
+  {"source": "Base", "cible": "Serveur", "valeur": 0},
+  {"source": "Serveur", "cible": "Cache", "valeur": 1},
+  {"source": "Cache", "cible": "Serveur", "valeur": 0},
+  {"source": "Serveur", "cible": "Client", "valeur": 0}
+]

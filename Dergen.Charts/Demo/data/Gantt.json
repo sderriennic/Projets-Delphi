@@ -1,0 +1,9 @@
+[
+  {"tache": "Cadrage", "debut": "2026-01-05", "fin": "2026-01-16"},
+  {"tache": "Conception", "debut": "2026-01-12", "fin": "2026-02-06"},
+  {"tache": "Développement", "debut": "2026-02-02", "fin": "2026-03-27"},
+  {"tache": "Tests", "debut": "2026-03-16", "fin": "2026-04-10"},
+  {"tache": "Documentation", "debut": "2026-03-02", "fin": "2026-04-03"},
+  {"tache": "Formation", "debut": "2026-04-06", "fin": "2026-04-17"},
+  {"tache": "Mise en production", "debut": "2026-04-20", "fin": "2026-04-24"}
+]

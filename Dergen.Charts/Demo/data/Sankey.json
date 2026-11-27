@@ -1,0 +1,12 @@
+[
+  {"source": "Charbon", "cible": "Électricité", "valeur": 60},
+  {"source": "Gaz", "cible": "Électricité", "valeur": 90},
+  {"source": "Gaz", "cible": "Chaleur", "valeur": 120},
+  {"source": "Nucléaire", "cible": "Électricité", "valeur": 280},
+  {"source": "Renouvelables", "cible": "Électricité", "valeur": 110},
+  {"source": "Renouvelables", "cible": "Chaleur", "valeur": 40},
+  {"source": "Électricité", "cible": "Industrie", "valeur": 150},
+  {"source": "Électricité", "cible": "Résidentiel", "valeur": 170},
+  {"source": "Chaleur", "cible": "Industrie", "valeur": 70},
+  {"source": "Chaleur", "cible": "Résidentiel", "valeur": 90}
+]

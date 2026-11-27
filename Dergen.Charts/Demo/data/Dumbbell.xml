@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne pays="France" debut="62" fin="71"/>
+  <ligne pays="Allemagne" debut="70" fin="76"/>
+  <ligne pays="Espagne" debut="48" fin="66"/>
+  <ligne pays="Italie" debut="55" fin="63"/>
+  <ligne pays="Pologne" debut="38" fin="61"/>
+  <ligne pays="Suède" debut="74" fin="79"/>
+  <ligne pays="Grèce" debut="45" fin="52"/>
+  <ligne pays="Irlande" debut="52" fin="78"/>
+</donnees>

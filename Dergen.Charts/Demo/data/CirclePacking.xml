@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Ventes">
+  <n nom="Nord">
+    <n nom="Produit A" valeur="40"/>
+    <n nom="Produit B" valeur="25"/>
+    <n nom="Produit C" valeur="12"/>
+  </n>
+  <n nom="Sud">
+    <n nom="Produit A" valeur="30"/>
+    <n nom="Produit B" valeur="45"/>
+  </n>
+  <n nom="Ouest">
+    <n nom="Produit A" valeur="18"/>
+    <n nom="Produit C" valeur="28"/>
+    <n nom="Produit D" valeur="9"/>
+  </n>
+</n>

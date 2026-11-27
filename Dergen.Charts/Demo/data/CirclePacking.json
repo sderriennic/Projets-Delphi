@@ -1,0 +1,52 @@
+{
+  "nom": "Ventes",
+  "enfants": [
+    {
+      "nom": "Nord",
+      "enfants": [
+        {
+          "nom": "Produit A",
+          "valeur": 40
+        },
+        {
+          "nom": "Produit B",
+          "valeur": 25
+        },
+        {
+          "nom": "Produit C",
+          "valeur": 12
+        }
+      ]
+    },
+    {
+      "nom": "Sud",
+      "enfants": [
+        {
+          "nom": "Produit A",
+          "valeur": 30
+        },
+        {
+          "nom": "Produit B",
+          "valeur": 45
+        }
+      ]
+    },
+    {
+      "nom": "Ouest",
+      "enfants": [
+        {
+          "nom": "Produit A",
+          "valeur": 18
+        },
+        {
+          "nom": "Produit C",
+          "valeur": 28
+        },
+        {
+          "nom": "Produit D",
+          "valeur": 9
+        }
+      ]
+    }
+  ]
+}

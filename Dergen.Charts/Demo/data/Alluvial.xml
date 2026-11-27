@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><source>Écoles</source><cible>Licence</cible><valeur>400</valeur></ligne>
+  <ligne><source>Écoles</source><cible>BTS</cible><valeur>250</valeur></ligne>
+  <ligne><source>Licence</source><cible>Master</cible><valeur>220</valeur></ligne>
+  <ligne><source>Licence</source><cible>Emploi</cible><valeur>150</valeur></ligne>
+  <ligne><source>BTS</source><cible>Emploi</cible><valeur>190</valeur></ligne>
+  <ligne><source>BTS</source><cible>Licence pro</cible><valeur>60</valeur></ligne>
+  <ligne><source>Master</source><cible>Emploi</cible><valeur>180</valeur></ligne>
+  <ligne><source>Master</source><cible>Doctorat</cible><valeur>30</valeur></ligne>
+  <ligne><source>Licence pro</source><cible>Emploi</cible><valeur>55</valeur></ligne>
+</donnees>

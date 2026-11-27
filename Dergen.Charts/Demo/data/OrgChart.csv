@@ -1,0 +1,12 @@
+﻿id,parent,nom
+1,,Direction générale
+2,1,Finance
+3,2,Comptabilité
+4,2,Contrôle de gestion
+5,1,Technique
+6,5,Développement
+7,5,Infrastructure
+8,5,Support
+9,1,Commercial
+10,9,France
+11,9,Export

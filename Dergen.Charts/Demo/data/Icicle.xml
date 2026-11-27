@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Disque">
+  <n nom="Documents">
+    <n nom="Rapports" valeur="12"/>
+    <n nom="Tableurs" valeur="8"/>
+    <n nom="Archives" valeur="25"/>
+  </n>
+  <n nom="Médias">
+    <n nom="Photos" valeur="60"/>
+    <n nom="Vidéos" valeur="140"/>
+    <n nom="Musique" valeur="35"/>
+  </n>
+  <n nom="Système">
+    <n nom="Programmes" valeur="55"/>
+    <n nom="Données" valeur="20"/>
+  </n>
+</n>

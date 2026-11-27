@@ -1,0 +1,14 @@
+1) uses (Demo/Dergen.Chart.Demo.Main.pas) : ajouter   Dergen.Chart.CirclePacking
+   dpr / dpk : Dergen.Chart.CirclePacking in 'Dergen.Chart.CirclePacking.pas'
+
+2) declaration (section private, avec les autres Build*) :
+    procedure BuildCirclePacking;
+
+3) appel dans FormCreate (apres BuildIcicle) :
+  BuildCirclePacking;
+
+4) implementation (meme donnee que Treemap/Icicle via FillTree) :
+procedure TDemoForm.BuildCirclePacking;
+begin
+  FillTree(AddChart(TCirclePackingCtrl, 'Circle packing', 'Population (M)') as TCirclePackingCtrl);
+end;

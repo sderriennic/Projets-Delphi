@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><poste>Ventes</poste><montant>520</montant></ligne>
+  <ligne><poste>Services</poste><montant>180</montant></ligne>
+  <ligne><poste>Coûts</poste><montant>-240</montant></ligne>
+  <ligne><poste>Salaires</poste><montant>-310</montant></ligne>
+  <ligne><poste>Impôts</poste><montant>-60</montant></ligne>
+  <ligne><poste>Subventions</poste><montant>40</montant></ligne>
+  <ligne><poste>Divers</poste><montant>-25</montant></ligne>
+</donnees>

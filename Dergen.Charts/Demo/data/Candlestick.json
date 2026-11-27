@@ -1,0 +1,17 @@
+[
+  {"seance": "S01", "ouverture": 100.0, "haut": 101.8, "bas": 99.09, "cloture": 101.44},
+  {"seance": "S02", "ouverture": 101.44, "haut": 103.36, "bas": 97.55, "cloture": 99.34},
+  {"seance": "S03", "ouverture": 99.34, "haut": 103.41, "bas": 98.11, "cloture": 102.92},
+  {"seance": "S04", "ouverture": 102.92, "haut": 103.7, "bas": 97.76, "cloture": 99.17},
+  {"seance": "S05", "ouverture": 99.17, "haut": 99.91, "bas": 93.67, "cloture": 95.4},
+  {"seance": "S06", "ouverture": 95.4, "haut": 96.81, "bas": 93.8, "cloture": 96.03},
+  {"seance": "S07", "ouverture": 96.03, "haut": 99.22, "bas": 93.96, "cloture": 98.91},
+  {"seance": "S08", "ouverture": 98.91, "haut": 101.89, "bas": 98.27, "cloture": 100.84},
+  {"seance": "S09", "ouverture": 100.84, "haut": 106.02, "bas": 100.34, "cloture": 104.98},
+  {"seance": "S10", "ouverture": 104.98, "haut": 107.14, "bas": 100.17, "cloture": 101.8},
+  {"seance": "S11", "ouverture": 101.8, "haut": 106.57, "bas": 100.32, "cloture": 104.66},
+  {"seance": "S12", "ouverture": 104.66, "haut": 110.06, "bas": 103.15, "cloture": 108.93},
+  {"seance": "S13", "ouverture": 108.93, "haut": 113.64, "bas": 106.73, "cloture": 111.98},
+  {"seance": "S14", "ouverture": 111.98, "haut": 114.74, "bas": 111.58, "cloture": 112.89},
+  {"seance": "S15", "ouverture": 112.89, "haut": 113.83, "bas": 110.35, "cloture": 110.83}
+]

@@ -1,0 +1,11 @@
+[
+  {"source": "Alice", "cible": "Bruno", "valeur": 3},
+  {"source": "Alice", "cible": "Claire", "valeur": 2},
+  {"source": "Bruno", "cible": "David", "valeur": 4},
+  {"source": "Claire", "cible": "David", "valeur": 1},
+  {"source": "David", "cible": "Emma", "valeur": 5},
+  {"source": "Emma", "cible": "Alice", "valeur": 2},
+  {"source": "Bruno", "cible": "Emma", "valeur": 1},
+  {"source": "Claire", "cible": "Félix", "valeur": 3},
+  {"source": "Félix", "cible": "Emma", "valeur": 2}
+]

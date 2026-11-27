@@ -1,0 +1,73 @@
+{
+  "nom": "Monde",
+  "enfants": [
+    {
+      "nom": "Europe",
+      "enfants": [
+        {
+          "nom": "France",
+          "valeur": 67
+        },
+        {
+          "nom": "Allemagne",
+          "valeur": 83
+        },
+        {
+          "nom": "Espagne",
+          "valeur": 48
+        },
+        {
+          "nom": "Italie",
+          "valeur": 59
+        }
+      ]
+    },
+    {
+      "nom": "Asie",
+      "enfants": [
+        {
+          "nom": "Chine",
+          "valeur": 140
+        },
+        {
+          "nom": "Inde",
+          "valeur": 140
+        },
+        {
+          "nom": "Japon",
+          "valeur": 124
+        }
+      ]
+    },
+    {
+      "nom": "Amérique",
+      "enfants": [
+        {
+          "nom": "États-Unis",
+          "valeur": 33
+        },
+        {
+          "nom": "Brésil",
+          "valeur": 21
+        },
+        {
+          "nom": "Mexique",
+          "valeur": 13
+        }
+      ]
+    },
+    {
+      "nom": "Afrique",
+      "enfants": [
+        {
+          "nom": "Nigeria",
+          "valeur": 22
+        },
+        {
+          "nom": "Égypte",
+          "valeur": 11
+        }
+      ]
+    }
+  ]
+}

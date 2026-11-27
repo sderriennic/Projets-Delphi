@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><site>Site 1</site><x>41.1</x><y>11.0</y></ligne>
+  <ligne><site>Site 2</site><x>87.2</x><y>56.0</y></ligne>
+  <ligne><site>Site 3</site><x>69.6</x><y>24.1</y></ligne>
+  <ligne><site>Site 4</site><x>49.9</x><y>84.6</y></ligne>
+  <ligne><site>Site 5</site><x>62.9</x><y>17.9</y></ligne>
+  <ligne><site>Site 6</site><x>17.6</x><y>72.0</y></ligne>
+  <ligne><site>Site 7</site><x>53.5</x><y>72.2</y></ligne>
+  <ligne><site>Site 8</site><x>43.6</x><y>57.5</y></ligne>
+  <ligne><site>Site 9</site><x>37.6</x><y>94.8</y></ligne>
+  <ligne><site>Site 10</site><x>17.4</x><y>49.4</y></ligne>
+  <ligne><site>Site 11</site><x>73.0</x><y>82.5</y></ligne>
+  <ligne><site>Site 12</site><x>18.8</x><y>19.4</y></ligne>
+  <ligne><site>Site 13</site><x>66.2</x><y>58.7</y></ligne>
+  <ligne><site>Site 14</site><x>39.6</x><y>58.6</y></ligne>
+</donnees>

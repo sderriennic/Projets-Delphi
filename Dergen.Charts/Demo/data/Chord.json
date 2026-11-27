@@ -1,0 +1,11 @@
+[
+  {"source": "Europe", "cible": "Asie", "valeur": 30},
+  {"source": "Europe", "cible": "Amérique", "valeur": 45},
+  {"source": "Asie", "cible": "Europe", "valeur": 25},
+  {"source": "Asie", "cible": "Amérique", "valeur": 35},
+  {"source": "Amérique", "cible": "Europe", "valeur": 40},
+  {"source": "Amérique", "cible": "Asie", "valeur": 20},
+  {"source": "Afrique", "cible": "Europe", "valeur": 50},
+  {"source": "Europe", "cible": "Afrique", "valeur": 12},
+  {"source": "Asie", "cible": "Afrique", "valeur": 18}
+]

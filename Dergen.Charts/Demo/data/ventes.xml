@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ventes>
+  <vente pays="France" ca="820.5"/>
+  <vente pays="Allemagne" ca="910.2"/>
+  <vente pays="Espagne" ca="540"/>
+  <vente pays="Italie" ca="610.8"/>
+  <vente pays="Belgique" ca="230"/>
+  <vente pays="Suisse" ca="280.4"/>
+  <vente pays="Portugal" ca="150"/>
+  <vente pays="Pays-Bas" ca="330.7"/>
+</ventes>

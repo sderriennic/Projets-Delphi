@@ -1,0 +1,9 @@
+[
+  {"ensemble": "Delphi", "taille": 40},
+  {"ensemble": "SQL", "taille": 30},
+  {"ensemble": "Web", "taille": 24},
+  {"ensemble": "Delphi & SQL", "taille": 16},
+  {"ensemble": "Delphi & Web", "taille": 8},
+  {"ensemble": "SQL & Web", "taille": 9},
+  {"ensemble": "Delphi & SQL & Web", "taille": 5}
+]

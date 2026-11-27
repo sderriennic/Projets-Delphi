@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne mot="Delphi" poids="100"/>
+  <ligne mot="VCL" poids="85"/>
+  <ligne mot="FireMonkey" poids="60"/>
+  <ligne mot="Component" poids="70"/>
+  <ligne mot="Object Pascal" poids="55"/>
+  <ligne mot="Unit" poids="40"/>
+  <ligne mot="Package" poids="38"/>
+  <ligne mot="Form" poids="45"/>
+  <ligne mot="Event" poids="42"/>
+  <ligne mot="Property" poids="48"/>
+  <ligne mot="Class" poids="52"/>
+  <ligne mot="Record" poids="30"/>
+  <ligne mot="Generics" poids="36"/>
+  <ligne mot="Thread" poids="33"/>
+  <ligne mot="FireDAC" poids="58"/>
+  <ligne mot="DataSet" poids="44"/>
+  <ligne mot="Grid" poids="28"/>
+  <ligne mot="Chart" poids="50"/>
+  <ligne mot="Canvas" poids="35"/>
+  <ligne mot="Bitmap" poids="26"/>
+  <ligne mot="Registry" poids="18"/>
+  <ligne mot="Compiler" poids="32"/>
+  <ligne mot="Debugger" poids="30"/>
+  <ligne mot="IDE" poids="34"/>
+  <ligne mot="Style" poids="22"/>
+  <ligne mot="Interface" poids="31"/>
+  <ligne mot="Exception" poids="24"/>
+  <ligne mot="Stream" poids="20"/>
+  <ligne mot="Message" poids="16"/>
+  <ligne mot="Handle" poids="12"/>
+</donnees>

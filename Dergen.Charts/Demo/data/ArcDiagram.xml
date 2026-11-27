@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><source>Alice</source><cible>Bruno</cible><valeur>3</valeur></ligne>
+  <ligne><source>Alice</source><cible>Claire</cible><valeur>2</valeur></ligne>
+  <ligne><source>Bruno</source><cible>David</cible><valeur>4</valeur></ligne>
+  <ligne><source>Claire</source><cible>David</cible><valeur>1</valeur></ligne>
+  <ligne><source>David</source><cible>Emma</cible><valeur>5</valeur></ligne>
+  <ligne><source>Emma</source><cible>Alice</cible><valeur>2</valeur></ligne>
+  <ligne><source>Bruno</source><cible>Emma</cible><valeur>1</valeur></ligne>
+  <ligne><source>Claire</source><cible>Félix</cible><valeur>3</valeur></ligne>
+  <ligne><source>Félix</source><cible>Emma</cible><valeur>2</valeur></ligne>
+</donnees>

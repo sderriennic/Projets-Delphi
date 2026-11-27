@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><groupe>Cultures</groupe><sable>45.0</sable><limon>35.0</limon><argile>20.0</argile><echantillon>Cul 1</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>50.7</sable><limon>37.6</limon><argile>11.8</argile><echantillon>Cul 2</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>41.3</sable><limon>30.4</limon><argile>28.3</argile><echantillon>Cul 3</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>41.7</sable><limon>40.8</limon><argile>17.5</argile><echantillon>Cul 4</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>50.8</sable><limon>29.1</limon><argile>20.1</argile><echantillon>Cul 5</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>44.5</sable><limon>39.8</limon><argile>15.6</argile><echantillon>Cul 6</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>39.5</sable><limon>32.2</limon><argile>28.4</argile><echantillon>Cul 7</echantillon></ligne>
+  <ligne><groupe>Cultures</groupe><sable>49.0</sable><limon>35.3</limon><argile>15.7</argile><echantillon>Cul 8</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>30.0</sable><limon>45.5</limon><argile>24.5</argile><echantillon>For 1</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>26.4</sable><limon>34.0</limon><argile>39.6</argile><echantillon>For 2</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>19.0</sable><limon>45.4</limon><argile>35.6</argile><echantillon>For 3</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>27.4</sable><limon>36.2</limon><argile>36.3</argile><echantillon>For 4</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>29.4</sable><limon>41.4</limon><argile>29.2</argile><echantillon>For 5</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>19.7</sable><limon>41.2</limon><argile>39.0</argile><echantillon>For 6</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>24.0</sable><limon>36.4</limon><argile>39.6</argile><echantillon>For 7</echantillon></ligne>
+  <ligne><groupe>Forêts</groupe><sable>30.9</sable><limon>45.3</limon><argile>23.8</argile><echantillon>For 8</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>20.5</sable><limon>45.5</limon><argile>34.1</argile><echantillon>Pra 1</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>10.9</sable><limon>52.4</limon><argile>36.7</argile><echantillon>Pra 2</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>12.2</sable><limon>50.1</limon><argile>37.6</argile><echantillon>Pra 3</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>20.9</sable><limon>47.3</limon><argile>31.8</argile><echantillon>Pra 4</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>14.0</sable><limon>54.7</limon><argile>31.3</argile><echantillon>Pra 5</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>9.7</sable><limon>44.1</limon><argile>46.1</argile><echantillon>Pra 6</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>19.4</sable><limon>55.9</limon><argile>24.7</argile><echantillon>Pra 7</echantillon></ligne>
+  <ligne><groupe>Prairies</groupe><sable>17.4</sable><limon>45.3</limon><argile>37.4</argile><echantillon>Pra 8</echantillon></ligne>
+</donnees>

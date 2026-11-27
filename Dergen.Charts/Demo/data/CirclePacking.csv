@@ -1,0 +1,13 @@
+﻿id;parent;nom;valeur
+1;;Ventes;
+2;1;Nord;
+3;2;Produit A;40
+4;2;Produit B;25
+5;2;Produit C;12
+6;1;Sud;
+7;6;Produit A;30
+8;6;Produit B;45
+9;1;Ouest;
+10;9;Produit A;18
+11;9;Produit C;28
+12;9;Produit D;9

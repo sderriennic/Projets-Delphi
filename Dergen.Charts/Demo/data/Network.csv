@@ -1,0 +1,11 @@
+﻿source;cible;valeur
+Alice;Bruno;3
+Alice;Claire;2
+Bruno;David;4
+Claire;David;1
+David;Emma;5
+Emma;Alice;2
+Bruno;Emma;1
+Claire;Félix;3
+Félix;Emma;2
+Gaëlle;Alice;1

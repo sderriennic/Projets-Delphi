@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne cible="C01" angle="7" distance="84.3"/>
+  <ligne cible="C02" angle="42" distance="37.2"/>
+  <ligne cible="C03" angle="71" distance="28.0"/>
+  <ligne cible="C04" angle="101" distance="31.8"/>
+  <ligne cible="C05" angle="128" distance="71.1"/>
+  <ligne cible="C06" angle="152" distance="63.7"/>
+  <ligne cible="C07" angle="185" distance="57.7"/>
+  <ligne cible="C08" angle="217" distance="28.1"/>
+  <ligne cible="C09" angle="252" distance="36.6"/>
+  <ligne cible="C10" angle="277" distance="69.8"/>
+  <ligne cible="C11" angle="301" distance="33.3"/>
+  <ligne cible="C12" angle="331" distance="79.4"/>
+</donnees>

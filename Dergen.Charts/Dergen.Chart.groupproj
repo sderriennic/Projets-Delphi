@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{0609E4DE-B7D4-4AFF-9AA5-1BF04C651B8B}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Dergen.Chart.Runtime.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Dergen.Chart.Design.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Dergen.Chart.FireDAC.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Dergen_Chart_Runtime">
+        <MSBuild Projects="Dergen.Chart.Runtime.dproj"/>
+    </Target>
+    <Target Name="Dergen_Chart_Runtime:Clean">
+        <MSBuild Projects="Dergen.Chart.Runtime.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Dergen_Chart_Runtime:Make">
+        <MSBuild Projects="Dergen.Chart.Runtime.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Dergen_Chart_Design">
+        <MSBuild Projects="Dergen.Chart.Design.dproj"/>
+    </Target>
+    <Target Name="Dergen_Chart_Design:Clean">
+        <MSBuild Projects="Dergen.Chart.Design.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Dergen_Chart_Design:Make">
+        <MSBuild Projects="Dergen.Chart.Design.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Dergen_Chart_FireDAC">
+        <MSBuild Projects="Dergen.Chart.FireDAC.dproj"/>
+    </Target>
+    <Target Name="Dergen_Chart_FireDAC:Clean">
+        <MSBuild Projects="Dergen.Chart.FireDAC.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Dergen_Chart_FireDAC:Make">
+        <MSBuild Projects="Dergen.Chart.FireDAC.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Dergen_Chart_Runtime;Dergen_Chart_Design;Dergen_Chart_FireDAC"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Dergen_Chart_Runtime:Clean;Dergen_Chart_Design:Clean;Dergen_Chart_FireDAC:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Dergen_Chart_Runtime:Make;Dergen_Chart_Design:Make;Dergen_Chart_FireDAC:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

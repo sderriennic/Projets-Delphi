@@ -1,0 +1,5 @@
+[
+  {"produit": "Produit A", "Qualite": 8, "Prix": 6, "Delai": 7, "Service": 9, "Image": 7, "Innovation": 5},
+  {"produit": "Produit B", "Qualite": 6, "Prix": 9, "Delai": 5, "Service": 6, "Image": 8, "Innovation": 7},
+  {"produit": "Produit C", "Qualite": 9, "Prix": 4, "Delai": 8, "Service": 7, "Image": 6, "Innovation": 9}
+]

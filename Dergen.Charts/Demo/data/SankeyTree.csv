@@ -1,0 +1,12 @@
+﻿id,parent,nom,valeur
+1,,Énergie,
+2,1,Électricité,
+3,2,Nucléaire,280
+4,2,Renouvelables,110
+5,2,Gaz,90
+6,1,Chaleur,
+7,6,Gaz,120
+8,6,Bois,40
+9,1,Transport,
+10,9,Pétrole,200
+11,9,Biocarburants,20

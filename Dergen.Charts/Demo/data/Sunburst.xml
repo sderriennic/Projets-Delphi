@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Budget">
+  <n nom="Personnel">
+    <n nom="Salaires" valeur="400"/>
+    <n nom="Formation" valeur="40"/>
+    <n nom="Primes" valeur="60"/>
+  </n>
+  <n nom="Fonctionnement">
+    <n nom="Loyers" valeur="120"/>
+    <n nom="Énergie" valeur="45"/>
+    <n nom="Fournitures" valeur="30"/>
+  </n>
+  <n nom="Investissement">
+    <n nom="Matériel" valeur="150"/>
+    <n nom="Logiciels" valeur="80"/>
+  </n>
+</n>

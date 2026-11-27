@@ -1,0 +1,20 @@
+[
+  {"groupe": "Europe", "x": 41.9, "y": 53.9, "taille": 25.7, "nom": "Eur 1"},
+  {"groupe": "Europe", "x": 33.8, "y": 53.4, "taille": 9.0, "nom": "Eur 2"},
+  {"groupe": "Europe", "x": 41.0, "y": 73.2, "taille": 41.9, "nom": "Eur 3"},
+  {"groupe": "Europe", "x": 19.8, "y": 59.5, "taille": 54.9, "nom": "Eur 4"},
+  {"groupe": "Europe", "x": 22.9, "y": 84.7, "taille": 16.6, "nom": "Eur 5"},
+  {"groupe": "Europe", "x": 18.8, "y": 78.7, "taille": 46.1, "nom": "Eur 6"},
+  {"groupe": "Asie", "x": 79.2, "y": 74.9, "taille": 43.3, "nom": "Asi 1"},
+  {"groupe": "Asie", "x": 77.3, "y": 56.3, "taille": 18.2, "nom": "Asi 2"},
+  {"groupe": "Asie", "x": 63.6, "y": 52.2, "taille": 30.6, "nom": "Asi 3"},
+  {"groupe": "Asie", "x": 75.4, "y": 53.1, "taille": 24.8, "nom": "Asi 4"},
+  {"groupe": "Asie", "x": 83.8, "y": 58.8, "taille": 49.2, "nom": "Asi 5"},
+  {"groupe": "Asie", "x": 78.0, "y": 69.4, "taille": 22.6, "nom": "Asi 6"},
+  {"groupe": "Amérique", "x": 34.3, "y": 18.3, "taille": 7.5, "nom": "Amé 1"},
+  {"groupe": "Amérique", "x": 58.1, "y": 33.7, "taille": 5.9, "nom": "Amé 2"},
+  {"groupe": "Amérique", "x": 46.9, "y": 28.0, "taille": 44.6, "nom": "Amé 3"},
+  {"groupe": "Amérique", "x": 37.6, "y": 14.1, "taille": 17.7, "nom": "Amé 4"},
+  {"groupe": "Amérique", "x": 47.5, "y": 15.8, "taille": 35.3, "nom": "Amé 5"},
+  {"groupe": "Amérique", "x": 61.0, "y": 19.2, "taille": 47.0, "nom": "Amé 6"}
+]

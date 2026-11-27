@@ -1,0 +1,69 @@
+{
+  "nom": "Site web",
+  "enfants": [
+    {
+      "nom": "Contenu",
+      "enfants": [
+        {
+          "nom": "Textes"
+        },
+        {
+          "nom": "Images"
+        },
+        {
+          "nom": "Vidéos"
+        }
+      ]
+    },
+    {
+      "nom": "Technique",
+      "enfants": [
+        {
+          "nom": "Frontend"
+        },
+        {
+          "nom": "Backend"
+        },
+        {
+          "nom": "Hébergement"
+        }
+      ]
+    },
+    {
+      "nom": "Marketing",
+      "enfants": [
+        {
+          "nom": "SEO"
+        },
+        {
+          "nom": "Réseaux"
+        },
+        {
+          "nom": "Newsletter"
+        }
+      ]
+    },
+    {
+      "nom": "Équipe",
+      "enfants": [
+        {
+          "nom": "Design"
+        },
+        {
+          "nom": "Développement"
+        }
+      ]
+    },
+    {
+      "nom": "Budget",
+      "enfants": [
+        {
+          "nom": "Licences"
+        },
+        {
+          "nom": "Prestataires"
+        }
+      ]
+    }
+  ]
+}

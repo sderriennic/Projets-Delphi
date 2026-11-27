@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><groupe>Europe</groupe><x>41.9</x><y>53.9</y><taille>25.7</taille><nom>Eur 1</nom></ligne>
+  <ligne><groupe>Europe</groupe><x>33.8</x><y>53.4</y><taille>9.0</taille><nom>Eur 2</nom></ligne>
+  <ligne><groupe>Europe</groupe><x>41.0</x><y>73.2</y><taille>41.9</taille><nom>Eur 3</nom></ligne>
+  <ligne><groupe>Europe</groupe><x>19.8</x><y>59.5</y><taille>54.9</taille><nom>Eur 4</nom></ligne>
+  <ligne><groupe>Europe</groupe><x>22.9</x><y>84.7</y><taille>16.6</taille><nom>Eur 5</nom></ligne>
+  <ligne><groupe>Europe</groupe><x>18.8</x><y>78.7</y><taille>46.1</taille><nom>Eur 6</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>79.2</x><y>74.9</y><taille>43.3</taille><nom>Asi 1</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>77.3</x><y>56.3</y><taille>18.2</taille><nom>Asi 2</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>63.6</x><y>52.2</y><taille>30.6</taille><nom>Asi 3</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>75.4</x><y>53.1</y><taille>24.8</taille><nom>Asi 4</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>83.8</x><y>58.8</y><taille>49.2</taille><nom>Asi 5</nom></ligne>
+  <ligne><groupe>Asie</groupe><x>78.0</x><y>69.4</y><taille>22.6</taille><nom>Asi 6</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>34.3</x><y>18.3</y><taille>7.5</taille><nom>Amé 1</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>58.1</x><y>33.7</y><taille>5.9</taille><nom>Amé 2</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>46.9</x><y>28.0</y><taille>44.6</taille><nom>Amé 3</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>37.6</x><y>14.1</y><taille>17.7</taille><nom>Amé 4</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>47.5</x><y>15.8</y><taille>35.3</taille><nom>Amé 5</nom></ligne>
+  <ligne><groupe>Amérique</groupe><x>61.0</x><y>19.2</y><taille>47.0</taille><nom>Amé 6</nom></ligne>
+</donnees>

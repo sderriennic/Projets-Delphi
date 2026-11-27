@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne source="Client" cible="Serveur" valeur="1"/>
+  <ligne source="Serveur" cible="Base" valeur="1"/>
+  <ligne source="Base" cible="Serveur" valeur="0"/>
+  <ligne source="Serveur" cible="Cache" valeur="1"/>
+  <ligne source="Cache" cible="Serveur" valeur="0"/>
+  <ligne source="Serveur" cible="Client" valeur="0"/>
+</donnees>

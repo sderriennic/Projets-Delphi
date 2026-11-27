@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><modele>Modèle A</modele><Puissance>89.7</Puissance><Poids>84.8</Poids><Conso>93.2</Conso><Prix>80.8</Prix><Vitesse>86.1</Vitesse></ligne>
+  <ligne><modele>Modèle B</modele><Puissance>21.9</Puissance><Poids>75.2</Poids><Conso>44.9</Conso><Prix>89.8</Prix><Vitesse>80.2</Vitesse></ligne>
+  <ligne><modele>Modèle C</modele><Puissance>84.8</Puissance><Poids>80.8</Poids><Conso>40.0</Conso><Prix>79.1</Prix><Vitesse>28.1</Vitesse></ligne>
+  <ligne><modele>Modèle D</modele><Puissance>85.4</Puissance><Poids>84.4</Poids><Conso>36.7</Conso><Prix>81.2</Prix><Vitesse>54.5</Vitesse></ligne>
+  <ligne><modele>Modèle E</modele><Puissance>42.9</Puissance><Poids>79.7</Poids><Conso>37.1</Conso><Prix>21.8</Prix><Vitesse>34.5</Vitesse></ligne>
+  <ligne><modele>Modèle F</modele><Puissance>44.6</Puissance><Poids>84.8</Poids><Conso>92.5</Conso><Prix>40.9</Prix><Vitesse>68.1</Vitesse></ligne>
+  <ligne><modele>Modèle G</modele><Puissance>50.0</Puissance><Poids>93.6</Poids><Conso>60.2</Conso><Prix>90.4</Prix><Vitesse>28.7</Vitesse></ligne>
+  <ligne><modele>Modèle H</modele><Puissance>92.8</Puissance><Poids>33.4</Poids><Conso>92.2</Conso><Prix>39.9</Prix><Vitesse>28.1</Vitesse></ligne>
+</donnees>

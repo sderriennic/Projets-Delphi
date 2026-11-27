@@ -1,0 +1,12 @@
+﻿ensembles,effectif
+Delphi,12
+SQL,9
+Web,14
+Python,7
+Delphi+SQL,8
+SQL+Web,6
+Delphi+Web,3
+SQL+Python,4
+Web+Python,5
+Delphi+SQL+Web,5
+SQL+Web+Python,2

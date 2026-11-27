@@ -1,0 +1,7 @@
+[
+  {"indicateur": "Ventes", "valeur": 72, "cible": 80},
+  {"indicateur": "Marge", "valeur": 18, "cible": 22},
+  {"indicateur": "Qualité", "valeur": 91, "cible": 90},
+  {"indicateur": "Délais", "valeur": 64, "cible": 75},
+  {"indicateur": "Satisfaction", "valeur": 84, "cible": 85}
+]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne indicateur="Processeur" valeur="62"/>
+  <ligne indicateur="Mémoire" valeur="48"/>
+  <ligne indicateur="Disque" valeur="81"/>
+  <ligne indicateur="Réseau" valeur="27"/>
+</donnees>

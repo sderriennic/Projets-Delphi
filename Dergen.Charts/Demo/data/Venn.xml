@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><ensemble>Delphi</ensemble><taille>40</taille></ligne>
+  <ligne><ensemble>SQL</ensemble><taille>30</taille></ligne>
+  <ligne><ensemble>Web</ensemble><taille>24</taille></ligne>
+  <ligne><ensemble>Delphi &amp; SQL</ensemble><taille>16</taille></ligne>
+  <ligne><ensemble>Delphi &amp; Web</ensemble><taille>8</taille></ligne>
+  <ligne><ensemble>SQL &amp; Web</ensemble><taille>9</taille></ligne>
+  <ligne><ensemble>Delphi &amp; SQL &amp; Web</ensemble><taille>5</taille></ligne>
+</donnees>

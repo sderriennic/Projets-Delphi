@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Monde">
+  <n nom="Europe">
+    <n nom="France" valeur="67"/>
+    <n nom="Allemagne" valeur="83"/>
+  </n>
+  <n nom="Asie">
+    <n nom="Chine" valeur="140"/>
+    <n nom="Inde" valeur="140"/>
+  </n>
+  <n nom="Amerique">
+    <n nom="USA" valeur="33"/>
+    <n nom="Bresil" valeur="21"/>
+  </n>
+</n>

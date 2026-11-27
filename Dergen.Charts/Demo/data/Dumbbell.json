@@ -1,0 +1,10 @@
+[
+  {"pays": "France", "debut": 62, "fin": 71},
+  {"pays": "Allemagne", "debut": 70, "fin": 76},
+  {"pays": "Espagne", "debut": 48, "fin": 66},
+  {"pays": "Italie", "debut": 55, "fin": 63},
+  {"pays": "Pologne", "debut": 38, "fin": 61},
+  {"pays": "Suède", "debut": 74, "fin": 79},
+  {"pays": "Grèce", "debut": 45, "fin": 52},
+  {"pays": "Irlande", "debut": 52, "fin": 78}
+]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><region>Europe</region><ventes>28</ventes></ligne>
+  <ligne><region>Asie</region><ventes>34</ventes></ligne>
+  <ligne><region>Amérique du Nord</region><ventes>18</ventes></ligne>
+  <ligne><region>Amérique du Sud</region><ventes>9</ventes></ligne>
+  <ligne><region>Afrique</region><ventes>8</ventes></ligne>
+  <ligne><region>Océanie</region><ventes>3</ventes></ligne>
+</donnees>

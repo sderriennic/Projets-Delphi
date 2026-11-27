@@ -1,0 +1,14 @@
+{
+  "nom": "Monde",
+  "enfants": [
+    { "nom": "Europe", "enfants": [
+        { "nom": "France", "valeur": 67 },
+        { "nom": "Allemagne", "valeur": 83 } ] },
+    { "nom": "Asie", "enfants": [
+        { "nom": "Chine", "valeur": 140 },
+        { "nom": "Inde", "valeur": 140 } ] },
+    { "nom": "Amerique", "enfants": [
+        { "nom": "USA", "valeur": 33 },
+        { "nom": "Bresil", "valeur": 21 } ] }
+  ]
+}

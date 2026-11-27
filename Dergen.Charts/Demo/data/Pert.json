@@ -1,0 +1,12 @@
+[
+  {"predecesseur": "", "tache": "Cadrage", "duree": 3},
+  {"predecesseur": "Cadrage", "tache": "Conception", "duree": 5},
+  {"predecesseur": "Cadrage", "tache": "Maquettes", "duree": 4},
+  {"predecesseur": "Conception", "tache": "Développement", "duree": 10},
+  {"predecesseur": "Maquettes", "tache": "Développement", "duree": 10},
+  {"predecesseur": "Développement", "tache": "Tests", "duree": 4},
+  {"predecesseur": "Conception", "tache": "Documentation", "duree": 6},
+  {"predecesseur": "Tests", "tache": "Formation", "duree": 3},
+  {"predecesseur": "Documentation", "tache": "Formation", "duree": 3},
+  {"predecesseur": "Formation", "tache": "Livraison", "duree": 1}
+]

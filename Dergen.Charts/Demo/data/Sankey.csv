@@ -1,0 +1,11 @@
+﻿source;cible;valeur
+Charbon;Électricité;60
+Gaz;Électricité;90
+Gaz;Chaleur;120
+Nucléaire;Électricité;280
+Renouvelables;Électricité;110
+Renouvelables;Chaleur;40
+Électricité;Industrie;150
+Électricité;Résidentiel;170
+Chaleur;Industrie;70
+Chaleur;Résidentiel;90

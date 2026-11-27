@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne predecesseur="" tache="Cadrage" duree="3"/>
+  <ligne predecesseur="Cadrage" tache="Conception" duree="5"/>
+  <ligne predecesseur="Cadrage" tache="Maquettes" duree="4"/>
+  <ligne predecesseur="Conception" tache="Développement" duree="10"/>
+  <ligne predecesseur="Maquettes" tache="Développement" duree="10"/>
+  <ligne predecesseur="Développement" tache="Tests" duree="4"/>
+  <ligne predecesseur="Conception" tache="Documentation" duree="6"/>
+  <ligne predecesseur="Tests" tache="Formation" duree="3"/>
+  <ligne predecesseur="Documentation" tache="Formation" duree="3"/>
+  <ligne predecesseur="Formation" tache="Livraison" duree="1"/>
+</donnees>

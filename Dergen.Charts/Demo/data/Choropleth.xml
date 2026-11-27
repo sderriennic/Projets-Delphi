@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne pays="FRA" population="68"/>
+  <ligne pays="DEU" population="83"/>
+  <ligne pays="ITA" population="59"/>
+  <ligne pays="ESP" population="48"/>
+  <ligne pays="GBR" population="67"/>
+  <ligne pays="PRT" population="10"/>
+  <ligne pays="NLD" population="18"/>
+  <ligne pays="BEL" population="12"/>
+  <ligne pays="CHE" population="9"/>
+  <ligne pays="SWE" population="10"/>
+  <ligne pays="NOR" population="5"/>
+  <ligne pays="POL" population="38"/>
+  <ligne pays="USA" population="335"/>
+  <ligne pays="CAN" population="40"/>
+  <ligne pays="MEX" population="128"/>
+  <ligne pays="BRA" population="215"/>
+  <ligne pays="ARG" population="46"/>
+  <ligne pays="CHN" population="1410"/>
+  <ligne pays="IND" population="1430"/>
+  <ligne pays="JPN" population="124"/>
+  <ligne pays="AUS" population="26"/>
+  <ligne pays="ZAF" population="60"/>
+  <ligne pays="EGY" population="112"/>
+  <ligne pays="RUS" population="144"/>
+</donnees>

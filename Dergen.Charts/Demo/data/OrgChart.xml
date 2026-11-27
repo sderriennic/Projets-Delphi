@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Direction générale">
+  <n nom="Finance">
+    <n nom="Comptabilité"/>
+    <n nom="Contrôle de gestion"/>
+  </n>
+  <n nom="Technique">
+    <n nom="Développement"/>
+    <n nom="Infrastructure"/>
+    <n nom="Support"/>
+  </n>
+  <n nom="Commercial">
+    <n nom="France"/>
+    <n nom="Export"/>
+  </n>
+</n>

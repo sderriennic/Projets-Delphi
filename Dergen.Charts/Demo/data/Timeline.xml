@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><evenement>Lancement du projet</evenement><debut>2026-01-12</debut><fin>2026-01-12</fin></ligne>
+  <ligne><evenement>Phase d'analyse</evenement><debut>2026-01-12</debut><fin>2026-02-20</fin></ligne>
+  <ligne><evenement>Prototype</evenement><debut>2026-02-23</debut><fin>2026-04-03</fin></ligne>
+  <ligne><evenement>Revue de conception</evenement><debut>2026-03-10</debut><fin>2026-03-10</fin></ligne>
+  <ligne><evenement>Développement</evenement><debut>2026-04-06</debut><fin>2026-07-10</fin></ligne>
+  <ligne><evenement>Version bêta</evenement><debut>2026-06-01</debut><fin>2026-06-01</fin></ligne>
+  <ligne><evenement>Recette</evenement><debut>2026-07-13</debut><fin>2026-08-07</fin></ligne>
+  <ligne><evenement>Mise en production</evenement><debut>2026-09-01</debut><fin>2026-09-01</fin></ligne>
+  <ligne><evenement>Support renforcé</evenement><debut>2026-09-01</debut><fin>2026-10-02</fin></ligne>
+</donnees>

@@ -1,0 +1,6 @@
+[
+  {"genre": "Rock", "Jan": 7.6, "Fev": 9.8, "Mar": 11.4, "Avr": 10.3, "Mai": 10.0, "Jun": 9.0, "Jul": 8.5, "Aou": 6.5, "Sep": 5.9, "Oct": 5.5, "Nov": 4.5, "Dec": 6.2},
+  {"genre": "Jazz", "Jan": 5.5, "Fev": 6.7, "Mar": 7.8, "Avr": 7.5, "Mai": 5.4, "Jun": 5.1, "Jul": 3.9, "Aou": 2.5, "Sep": 3.6, "Oct": 3.4, "Nov": 3.1, "Dec": 4.9},
+  {"genre": "Pop", "Jan": 13.5, "Fev": 13.8, "Mar": 12.7, "Avr": 11.5, "Mai": 11.3, "Jun": 9.4, "Jul": 7.1, "Aou": 6.8, "Sep": 6.3, "Oct": 6.5, "Nov": 8.1, "Dec": 10.5},
+  {"genre": "Classique", "Jan": 6.3, "Fev": 6.0, "Mar": 5.6, "Avr": 5.0, "Mai": 2.9, "Jun": 2.4, "Jul": 1.7, "Aou": 3.1, "Sep": 3.7, "Oct": 3.4, "Nov": 4.6, "Dec": 4.3}
+]

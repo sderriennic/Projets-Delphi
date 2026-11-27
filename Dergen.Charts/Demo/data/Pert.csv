@@ -1,0 +1,11 @@
+﻿predecesseur;tache;duree
+;Cadrage;3
+Cadrage;Conception;5
+Cadrage;Maquettes;4
+Conception;Développement;10
+Maquettes;Développement;10
+Développement;Tests;4
+Conception;Documentation;6
+Tests;Formation;3
+Documentation;Formation;3
+Formation;Livraison;1

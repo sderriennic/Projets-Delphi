@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne etape="Visiteurs" nombre="12000"/>
+  <ligne etape="Inscrits" nombre="4800"/>
+  <ligne etape="Essais" nombre="2100"/>
+  <ligne etape="Abonnés" nombre="900"/>
+  <ligne etape="Fidèles" nombre="540"/>
+</donnees>

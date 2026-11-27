@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Énergie">
+  <n nom="Électricité">
+    <n nom="Nucléaire" valeur="280"/>
+    <n nom="Renouvelables" valeur="110"/>
+    <n nom="Gaz" valeur="90"/>
+  </n>
+  <n nom="Chaleur">
+    <n nom="Gaz" valeur="120"/>
+    <n nom="Bois" valeur="40"/>
+  </n>
+  <n nom="Transport">
+    <n nom="Pétrole" valeur="200"/>
+    <n nom="Biocarburants" valeur="20"/>
+  </n>
+</n>

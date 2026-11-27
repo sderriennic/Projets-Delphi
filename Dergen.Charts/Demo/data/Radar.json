@@ -1,0 +1,14 @@
+[
+  {"cible": "C01", "angle": 7, "distance": 84.3},
+  {"cible": "C02", "angle": 42, "distance": 37.2},
+  {"cible": "C03", "angle": 71, "distance": 28.0},
+  {"cible": "C04", "angle": 101, "distance": 31.8},
+  {"cible": "C05", "angle": 128, "distance": 71.1},
+  {"cible": "C06", "angle": 152, "distance": 63.7},
+  {"cible": "C07", "angle": 185, "distance": 57.7},
+  {"cible": "C08", "angle": 217, "distance": 28.1},
+  {"cible": "C09", "angle": 252, "distance": 36.6},
+  {"cible": "C10", "angle": 277, "distance": 69.8},
+  {"cible": "C11", "angle": 301, "distance": 33.3},
+  {"cible": "C12", "angle": 331, "distance": 79.4}
+]

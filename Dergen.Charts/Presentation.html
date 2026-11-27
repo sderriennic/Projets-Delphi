@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dergen Charts : une bibliothèque de graphiques VCL pour Delphi</title>
+<style>
+  body { font-family: Georgia, serif; line-height: 1.6; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+  h1, h2, h3 { font-family: Helvetica, Arial, sans-serif; line-height: 1.25; }
+  h1 { font-size: 2rem; }
+  code, pre { font-family: Consolas, monospace; background: #f3f3f3; }
+  code { padding: 0 .25em; }
+  pre { padding: .8rem; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ccc; padding: .35rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #f3f3f3; }
+  .note { border-left: 4px solid #999; padding: .2rem 1rem; background: #fafafa; }
+</style>
+</head>
+<body>
+
+<h1>Dergen Charts : une bibliothèque de graphiques VCL pour Delphi</h1>
+<p><em>69 composants, 5 moteurs de rendu, une seule API, aucune dépendance externe.</em></p>
+
+<h2>Pourquoi cette bibliothèque</h2>
+<p>Les composants de graphiques classiques couvrent les courbes, les barres et les secteurs. Dès qu'il s'agit d'un
+diagramme de Sankey, d'un Sunburst, d'un Horizon chart ou de coordonnées parallèles, il faut en général intégrer une bibliothèque
+externe, souvent commerciale, ou tout dessiner à la main sur un <code>TCanvas</code>.</p>
+<p>Dergen Charts propose ces diagrammes sous forme de composants VCL natifs, pour Delphi 10.2 Tokyo et versions suivantes,
+à poser sur une fiche comme n'importe quel contrôle.</p>
+
+<h2>La philosophie</h2>
+
+<h3>1. Une API harmonisée, centralisée dans la classe de base</h3>
+<p>Le principe directeur est qu'une fonction qui a le même sens doit avoir le même nom partout, et vivre dans la classe de base
+<code>TChartBase</code> plutôt qu'être recopiée dans chaque composant. Apprendre un diagramme, c'est donc apprendre les quarante-deux autres.</p>
+<ul>
+  <li><code>AddItem(&lt;données&gt;, ACaption, AColor)</code> ajoute un élément ; <code>AddData</code> alimente une série ; <code>AddLink</code> relie deux nœuds d'un graphe.</li>
+  <li><code>Items</code>, <code>ItemCount</code>, <code>ClearItems</code>, <code>FindItem</code>, <code>IndexOfCaption</code>, <code>BeginUpdate</code> / <code>EndUpdate</code>.</li>
+  <li><code>Theme</code>, <code>ShowLegend</code>, <code>ShowItemLabels</code>, <code>Orientation</code> (pour les diagrammes cartésiens).</li>
+  <li><code>ExportImage</code> (PNG, BMP, SVG), <code>SaveToCsv</code>, <code>PrintTo</code>, <code>OnGetHint</code>, <code>MultiSelect</code>, <code>Animate</code>.</li>
+</ul>
+
+<h3>2. Le dessin est séparé de la logique</h3>
+<p>Aucun composant ne dessine directement : tous passent par une couche d'abstraction, <code>Dergen.Chart.Render</code>.
+Le moteur se choisit avec la propriété <code>RenderStyle</code>, y compris à l'exécution.</p>
+<table>
+  <tr><th>Moteur</th><th>Technologie</th><th>Remarque</th></tr>
+  <tr><td>GDI+</td><td>GDI+ de Windows</td><td>Moteur par défaut et moteur de repli</td></tr>
+  <tr><td>GDI (VCL)</td><td><code>TCanvas</code> de la VCL</td><td>Sans GDI+, le plus simple</td></tr>
+  <tr><td>OpenGL</td><td>OpenGL</td><td>Utile pour les grands volumes de points</td></tr>
+  <tr><td>Direct2D</td><td>Direct2D</td><td>Accéléré par le matériel</td></tr>
+  <tr><td>Vulkan</td><td>Vulkan (chargement dynamique)</td><td>Expérimental, non testé sur GPU</td></tr>
+</table>
+<p>Si un moteur ne peut pas s'initialiser, la bibliothèque retombe automatiquement sur GDI+.
+La propriété <code>RenderEngine</code> indique le moteur réellement utilisé (par exemple « GDI+ (repli depuis Vulkan) »),
+et non celui qui a été demandé.</p>
+
+<h3>3. Aucune bibliothèque externe</h3>
+<p>Tout repose sur la RTL, la VCL et les API Windows. Il n'y a rien à installer en dehors de Delphi, et le code source complet est fourni.</p>
+
+<h3>4. Les données arrivent de la même façon, d'où qu'elles viennent</h3>
+<p>Cinq composants non visuels alimentent n'importe quel diagramme avec exactement les mêmes propriétés :
+<code>TChartDataFeed</code> (un <code>TDataSet</code>), <code>TChartFireDAC</code> (une requête SQL), <code>TChartCsvFeed</code> (CSV),
+<code>TChartJsonFeed</code> (JSON) et <code>TChartXmlFeed</code> (XML). Les trois derniers lisent un fichier, un texte ou une adresse web
+(<code>URL</code>, avec <code>Headers</code> pour les API protégées).
+On choisit une disposition (<code>Layout</code> : enregistrements, séries, format long, groupes, arbre, liens), on nomme les champs, et on appelle <code>Execute</code>.
+Passer d'une source CSV à du JSON, du XML ou une base SQLite ne change que la source, pas le diagramme ni le mapping.</p>
+<p>Le document JSON ou XML est mis à plat en table (une ligne par enregistrement, colonnes <code>a.b</code> pour les objets imbriqués), puis typé comme un CSV :
+nombres (virgule ou point décimal), dates et textes sont reconnus automatiquement. Un arbre imbriqué (<code>ChildrenField</code> en JSON, <code>Nested</code> en XML)
+alimente directement Treemap, Sunburst, MindMap, etc. Tout repose sur la RTL (<code>System.JSON</code>, <code>System.Net.HttpClient</code> et un analyseur XML intégré).</p>
+
+<h3>5. Un aspect cohérent et sobre</h3>
+<p>Cinq thèmes (clair, sombre, pastel, monochrome, daltonien) fixent palette, fond et grille pour tous les composants.
+Une légende en cartouche blanc translucide, des dégradés discrets sur les barres et une zone de tracé qui s'adapte à la légende donnent
+un rendu uniforme d'un diagramme à l'autre.</p>
+
+<h2>Les 69 composants</h2>
+<table>
+  <tr><th>Famille</th><th>Composants</th></tr>
+  <tr><td>Comparer des valeurs</td><td>Bar, Lollipop, Bullet, Dumbbell, Gauge, Pareto, Tornado</td></tr>
+  <tr><td>Part d'un total, étapes d'un parcours</td><td>Pie (camembert / donut), Funnel (entonnoir), Marimekko, Waffle (gaufre), RadialBar (anneaux concentriques)</td></tr>
+  <tr><td>Évolution dans le temps</td><td>Line, Area, Bump, StreamGraph, Horizon, Candlestick, Renko, Kagi, Gantt, FanChart, CalendarHeatmap, Timeline, Sparkline, ControlChart</td></tr>
+  <tr><td>Cumul et écarts</td><td>Waterfall</td></tr>
+  <tr><td>Distributions</td><td>Violin, Ridgeline, Beeswarm, BoxPlot, Histogram, Density</td></tr>
+  <tr><td>Nuages de points</td><td>Scatter, Bubble, Hexbin (densité), Contour, BlandAltman, Ternary, Splom</td></tr>
+  <tr><td>Ensembles et intersections</td><td>Venn, UpSet</td></tr>
+  <tr><td>Valeurs par pays</td><td>Choropleth (carte du monde intégrée)</td></tr>
+  <tr><td>Hiérarchies</td><td>Treemap, Icicle, Sunburst, CirclePacking, Dendrogram, SankeyTree, MindMap</td></tr>
+  <tr><td>Flux et relations</td><td>Sankey, SankeyTree, Alluvial, Chord, ArcDiagram, Network</td></tr>
+  <tr><td>Processus et organisation</td><td>Flowchart, OrgChart, Sequence, Pert (chemin critique)</td></tr>
+  <tr><td>Plusieurs variables par individu</td><td>Radar, Spider, ParallelCoords, Polar, WindRose</td></tr>
+  <tr><td>Matrices et champs 2D</td><td>Heatmap, Spectrogram, Voronoi, Smith (abaque de Smith)</td></tr>
+  <tr><td>Texte</td><td>WordCloud (nuage de mots)</td></tr>
+</table>
+
+<h2>Un exemple</h2>
+<pre><code>procedure TForm1.FormCreate(Sender: TObject);
+begin
+  Lollipop1.BeginUpdate;
+  try
+    Lollipop1.AddItem(820, 'France');
+    Lollipop1.AddItem(410, 'Italie');
+    Lollipop1.AddItem(655, 'Espagne');
+  finally
+    Lollipop1.EndUpdate;
+  end;
+  Lollipop1.Theme := ctDark;
+  Lollipop1.RenderStyle := rsDirect2D;
+end;</code></pre>
+<p>Le même diagramme alimenté depuis un fichier CSV :</p>
+<pre><code>CsvFeed1.Chart := Lollipop1;
+CsvFeed1.Layout := dlRecords;
+CsvFeed1.CaptionField := 'Pays';
+CsvFeed1.ValueFields.Text := 'CA';
+CsvFeed1.FileName := 'ventes.csv';
+CsvFeed1.Execute;</code></pre>
+<p>Et depuis une API JSON sur le web :</p>
+<pre><code>JsonFeed1.Chart := Lollipop1;
+JsonFeed1.Layout := dlRecords;
+JsonFeed1.CaptionField := 'pays';
+JsonFeed1.ValueFields.Text := 'ca';
+JsonFeed1.RecordsPath := 'data.items';
+JsonFeed1.URL := 'https://exemple.fr/api/ventes';
+JsonFeed1.Execute;</code></pre>
+
+<h2>Organisation</h2>
+<ul>
+  <li><strong>Dergen.Chart.Runtime</strong> : les composants, les moteurs de rendu, les sources TDataSet, CSV, JSON, XML et le téléchargement HTTP.</li>
+  <li><strong>Dergen.Chart.FireDAC</strong> : l'interface SQL, séparée pour ne pas imposer FireDAC.</li>
+  <li><strong>Dergen.Chart.Design</strong> : l'enregistrement des composants dans la palette « Charts » et « Charts Data ».</li>
+  <li>Une démo galerie (choix du moteur, de l'orientation, du thème et de la source de données : code, CSV, JSON ou XML), une démo FireDAC dédiée, une démo de performance et des tests DUnit.</li>
+</ul>
+
+<h2>État du projet</h2>
+<p class="note">Le code est écrit pour Delphi 10.2 Tokyo et a été compilé et corrigé de façon itérative par son auteur. Le moteur Vulkan est expérimental,
+la multi-sélection n'a pas encore de surbrillance visuelle, et l'impression repose sur une image mise à l'échelle.</p>
+
+</body>
+</html>

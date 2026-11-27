@@ -1,0 +1,5 @@
+[
+  {"produit": "Logiciels", "Europe": 180, "Amérique": 220, "Asie": 140, "Afrique": 20},
+  {"produit": "Services", "Europe": 120, "Amérique": 90, "Asie": 110, "Afrique": 30},
+  {"produit": "Matériel", "Europe": 60, "Amérique": 40, "Asie": 150, "Afrique": 25}
+]

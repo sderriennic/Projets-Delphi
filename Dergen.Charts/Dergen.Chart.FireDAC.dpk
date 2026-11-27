@@ -1,0 +1,19 @@
+﻿package Dergen.Chart.FireDAC;
+
+{$DESCRIPTION 'Dergen Charts - interface FireDAC (runtime) ; TDataSet et CSV sont dans Dergen.Chart.Runtime - v1.0'}
+{$RUNONLY}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  dbrtl,
+  FireDACCommonDriver,
+  FireDACCommon,
+  FireDAC,
+  Dergen.Chart.Runtime;
+
+contains
+  Dergen.Chart.FireDAC in 'Sources\Dergen.Chart.FireDAC.pas';
+
+end.

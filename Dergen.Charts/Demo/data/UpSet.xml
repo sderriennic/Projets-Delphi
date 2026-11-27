@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><ensembles>Delphi</ensembles><effectif>12</effectif></ligne>
+  <ligne><ensembles>SQL</ensembles><effectif>9</effectif></ligne>
+  <ligne><ensembles>Web</ensembles><effectif>14</effectif></ligne>
+  <ligne><ensembles>Python</ensembles><effectif>7</effectif></ligne>
+  <ligne><ensembles>Delphi+SQL</ensembles><effectif>8</effectif></ligne>
+  <ligne><ensembles>SQL+Web</ensembles><effectif>6</effectif></ligne>
+  <ligne><ensembles>Delphi+Web</ensembles><effectif>3</effectif></ligne>
+  <ligne><ensembles>SQL+Python</ensembles><effectif>4</effectif></ligne>
+  <ligne><ensembles>Web+Python</ensembles><effectif>5</effectif></ligne>
+  <ligne><ensembles>Delphi+SQL+Web</ensembles><effectif>5</effectif></ligne>
+  <ligne><ensembles>SQL+Web+Python</ensembles><effectif>2</effectif></ligne>
+</donnees>

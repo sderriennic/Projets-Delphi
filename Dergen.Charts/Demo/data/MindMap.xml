@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Site web">
+  <n nom="Contenu">
+    <n nom="Textes"/>
+    <n nom="Images"/>
+    <n nom="Vidéos"/>
+  </n>
+  <n nom="Technique">
+    <n nom="Frontend"/>
+    <n nom="Backend"/>
+    <n nom="Hébergement"/>
+  </n>
+  <n nom="Marketing">
+    <n nom="SEO"/>
+    <n nom="Réseaux"/>
+    <n nom="Newsletter"/>
+  </n>
+  <n nom="Équipe">
+    <n nom="Design"/>
+    <n nom="Développement"/>
+  </n>
+  <n nom="Budget">
+    <n nom="Licences"/>
+    <n nom="Prestataires"/>
+  </n>
+</n>

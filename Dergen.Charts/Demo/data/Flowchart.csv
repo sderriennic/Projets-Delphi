@@ -1,0 +1,9 @@
+﻿source,cible,valeur
+Début,Saisie,1
+Saisie,Validation,1
+Validation,Accepté ?,1
+Accepté ?,Traitement,1
+Accepté ?,Rejet,1
+Traitement,Archivage,1
+Rejet,Saisie,1
+Archivage,Fin,1

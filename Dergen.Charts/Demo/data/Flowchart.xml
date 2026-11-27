@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><source>Début</source><cible>Saisie</cible><valeur>1</valeur></ligne>
+  <ligne><source>Saisie</source><cible>Validation</cible><valeur>1</valeur></ligne>
+  <ligne><source>Validation</source><cible>Accepté ?</cible><valeur>1</valeur></ligne>
+  <ligne><source>Accepté ?</source><cible>Traitement</cible><valeur>1</valeur></ligne>
+  <ligne><source>Accepté ?</source><cible>Rejet</cible><valeur>1</valeur></ligne>
+  <ligne><source>Traitement</source><cible>Archivage</cible><valeur>1</valeur></ligne>
+  <ligne><source>Rejet</source><cible>Saisie</cible><valeur>1</valeur></ligne>
+  <ligne><source>Archivage</source><cible>Fin</cible><valeur>1</valeur></ligne>
+</donnees>

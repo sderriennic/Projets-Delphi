@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n nom="Vivant">
+  <n nom="Animaux">
+    <n nom="Mammifères">
+      <n nom="Chat" valeur="1"/>
+      <n nom="Chien" valeur="1"/>
+      <n nom="Cheval" valeur="1"/>
+    </n>
+    <n nom="Oiseaux">
+      <n nom="Aigle" valeur="1"/>
+      <n nom="Moineau" valeur="1"/>
+      <n nom="Pingouin" valeur="1"/>
+    </n>
+  </n>
+  <n nom="Végétaux">
+    <n nom="Arbres">
+      <n nom="Chêne" valeur="1"/>
+      <n nom="Pin" valeur="1"/>
+    </n>
+    <n nom="Fleurs">
+      <n nom="Rose" valeur="1"/>
+      <n nom="Tulipe" valeur="1"/>
+    </n>
+  </n>
+</n>

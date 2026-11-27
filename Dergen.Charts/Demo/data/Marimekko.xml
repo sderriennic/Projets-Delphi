@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne produit="Logiciels" Europe="180" Amérique="220" Asie="140" Afrique="20"/>
+  <ligne produit="Services" Europe="120" Amérique="90" Asie="110" Afrique="30"/>
+  <ligne produit="Matériel" Europe="60" Amérique="40" Asie="150" Afrique="25"/>
+</donnees>

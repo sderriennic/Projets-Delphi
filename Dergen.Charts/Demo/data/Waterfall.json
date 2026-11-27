@@ -1,0 +1,9 @@
+[
+  {"poste": "Ventes", "montant": 520},
+  {"poste": "Services", "montant": 180},
+  {"poste": "Coûts", "montant": -240},
+  {"poste": "Salaires", "montant": -310},
+  {"poste": "Impôts", "montant": -60},
+  {"poste": "Subventions", "montant": 40},
+  {"poste": "Divers", "montant": -25}
+]

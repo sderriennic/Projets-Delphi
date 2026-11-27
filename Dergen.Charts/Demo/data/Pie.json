@@ -1,0 +1,8 @@
+[
+  {"region": "Europe", "ventes": 28},
+  {"region": "Asie", "ventes": 34},
+  {"region": "Amérique du Nord", "ventes": 18},
+  {"region": "Amérique du Sud", "ventes": 9},
+  {"region": "Afrique", "ventes": 8},
+  {"region": "Océanie", "ventes": 3}
+]

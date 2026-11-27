@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><indicateur>Ventes</indicateur><valeur>72</valeur><cible>80</cible></ligne>
+  <ligne><indicateur>Marge</indicateur><valeur>18</valeur><cible>22</cible></ligne>
+  <ligne><indicateur>Qualité</indicateur><valeur>91</valeur><cible>90</cible></ligne>
+  <ligne><indicateur>Délais</indicateur><valeur>64</valeur><cible>75</cible></ligne>
+  <ligne><indicateur>Satisfaction</indicateur><valeur>84</valeur><cible>85</cible></ligne>
+</donnees>

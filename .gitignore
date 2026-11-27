@@ -3,7 +3,22 @@
 *.exe
 *.dll
 *.bpl
+*.bpi
 *.dcp
+*.obj
+*.o
+*.a
+*.map
+*.drc
+*.rsm
+*.tds
+*.dres
+
+# Dossiers de sortie de compilation
+Win32/
+Win64/
+Debug/
+Release/
 
 # Fichiers de projet temporaires
 *.~*
@@ -11,6 +26,8 @@
 *.identcache
 *.dsk
 *.projdata
+*.stat
+*.tvsconfig
 
 # Historique et options
 __history/

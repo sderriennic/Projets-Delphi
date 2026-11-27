@@ -1,0 +1,10 @@
+[
+  {"modele": "Modèle A", "Puissance": 89.7, "Poids": 84.8, "Conso": 93.2, "Prix": 80.8, "Vitesse": 86.1},
+  {"modele": "Modèle B", "Puissance": 21.9, "Poids": 75.2, "Conso": 44.9, "Prix": 89.8, "Vitesse": 80.2},
+  {"modele": "Modèle C", "Puissance": 84.8, "Poids": 80.8, "Conso": 40.0, "Prix": 79.1, "Vitesse": 28.1},
+  {"modele": "Modèle D", "Puissance": 85.4, "Poids": 84.4, "Conso": 36.7, "Prix": 81.2, "Vitesse": 54.5},
+  {"modele": "Modèle E", "Puissance": 42.9, "Poids": 79.7, "Conso": 37.1, "Prix": 21.8, "Vitesse": 34.5},
+  {"modele": "Modèle F", "Puissance": 44.6, "Poids": 84.8, "Conso": 92.5, "Prix": 40.9, "Vitesse": 68.1},
+  {"modele": "Modèle G", "Puissance": 50.0, "Poids": 93.6, "Conso": 60.2, "Prix": 90.4, "Vitesse": 28.7},
+  {"modele": "Modèle H", "Puissance": 92.8, "Poids": 33.4, "Conso": 92.2, "Prix": 39.9, "Vitesse": 28.1}
+]

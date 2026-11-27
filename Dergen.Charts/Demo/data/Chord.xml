@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne source="Europe" cible="Asie" valeur="30"/>
+  <ligne source="Europe" cible="Amérique" valeur="45"/>
+  <ligne source="Asie" cible="Europe" valeur="25"/>
+  <ligne source="Asie" cible="Amérique" valeur="35"/>
+  <ligne source="Amérique" cible="Europe" valeur="40"/>
+  <ligne source="Amérique" cible="Asie" valeur="20"/>
+  <ligne source="Afrique" cible="Europe" valeur="50"/>
+  <ligne source="Europe" cible="Afrique" valeur="12"/>
+  <ligne source="Asie" cible="Afrique" valeur="18"/>
+</donnees>

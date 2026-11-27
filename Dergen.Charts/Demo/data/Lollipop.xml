@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne pays="France" ca="820.5"/>
+  <ligne pays="Allemagne" ca="910.2"/>
+  <ligne pays="Espagne" ca="540"/>
+  <ligne pays="Italie" ca="610.8"/>
+  <ligne pays="Belgique" ca="230"/>
+  <ligne pays="Suisse" ca="280.4"/>
+  <ligne pays="Portugal" ca="150"/>
+  <ligne pays="Pays-Bas" ca="330.7"/>
+</donnees>

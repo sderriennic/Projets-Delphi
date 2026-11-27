@@ -1,0 +1,5 @@
+[
+  {"ville": "Paris", "Jan": 4.3, "Fev": 6.7, "Mar": 10.3, "Avr": 14.0, "Mai": 18.0, "Jun": 19.5, "Jul": 19.2, "Aou": 17.7, "Sep": 13.6, "Oct": 10.6, "Nov": 7.1, "Dec": 5.0},
+  {"ville": "Madrid", "Jan": 6.4, "Fev": 9.5, "Mar": 12.7, "Avr": 19.1, "Mai": 22.3, "Jun": 24.9, "Jul": 25.1, "Aou": 23.3, "Sep": 17.9, "Oct": 12.9, "Nov": 8.5, "Dec": 6.3},
+  {"ville": "Oslo", "Jan": -5.3, "Fev": -1.6, "Mar": 3.8, "Avr": 9.5, "Mai": 14.0, "Jun": 15.9, "Jul": 16.7, "Aou": 13.6, "Sep": 8.1, "Oct": 3.5, "Nov": -1.7, "Dec": -5.0}
+]

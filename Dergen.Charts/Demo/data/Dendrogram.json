@@ -1,0 +1,75 @@
+{
+  "nom": "Vivant",
+  "enfants": [
+    {
+      "nom": "Animaux",
+      "enfants": [
+        {
+          "nom": "Mammifères",
+          "enfants": [
+            {
+              "nom": "Chat",
+              "valeur": 1
+            },
+            {
+              "nom": "Chien",
+              "valeur": 1
+            },
+            {
+              "nom": "Cheval",
+              "valeur": 1
+            }
+          ]
+        },
+        {
+          "nom": "Oiseaux",
+          "enfants": [
+            {
+              "nom": "Aigle",
+              "valeur": 1
+            },
+            {
+              "nom": "Moineau",
+              "valeur": 1
+            },
+            {
+              "nom": "Pingouin",
+              "valeur": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Végétaux",
+      "enfants": [
+        {
+          "nom": "Arbres",
+          "enfants": [
+            {
+              "nom": "Chêne",
+              "valeur": 1
+            },
+            {
+              "nom": "Pin",
+              "valeur": 1
+            }
+          ]
+        },
+        {
+          "nom": "Fleurs",
+          "enfants": [
+            {
+              "nom": "Rose",
+              "valeur": 1
+            },
+            {
+              "nom": "Tulipe",
+              "valeur": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><indicateur>Visites</indicateur><Jan>50.0</Jan><Fev>57.1</Fev><Mar>60.5</Mar><Avr>63.7</Avr><Mai>58.3</Mai><Jun>55.9</Jun><Jul>47.8</Jul><Aou>40.8</Aou><Sep>38.9</Sep><Oct>37.5</Oct><Nov>41.4</Nov><Dec>49.1</Dec></ligne>
+  <ligne><indicateur>Ventes</indicateur><Jan>33.1</Jan><Fev>39.9</Fev><Mar>38.8</Mar><Avr>36.1</Avr><Mai>34.0</Mai><Jun>27.5</Jun><Jul>25.2</Jul><Aou>19.6</Aou><Sep>23.3</Sep><Oct>24.6</Oct><Nov>26.6</Nov><Dec>33.0</Dec></ligne>
+  <ligne><indicateur>Marge</indicateur><Jan>24.0</Jan><Fev>24.9</Fev><Mar>24.5</Mar><Avr>22.6</Avr><Mai>17.4</Mai><Jun>18.0</Jun><Jul>15.8</Jul><Aou>14.5</Aou><Sep>18.6</Sep><Oct>21.0</Oct><Nov>23.4</Nov><Dec>25.7</Dec></ligne>
+  <ligne><indicateur>Retours</indicateur><Jan>10.9</Jan><Fev>12.8</Fev><Mar>10.2</Mar><Avr>7.5</Avr><Mai>4.4</Mai><Jun>5.8</Jun><Jul>4.9</Jul><Aou>4.5</Aou><Sep>7.5</Sep><Oct>10.1</Oct><Nov>9.9</Nov><Dec>13.4</Dec></ligne>
+</donnees>

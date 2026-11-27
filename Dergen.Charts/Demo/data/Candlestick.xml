@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><seance>S01</seance><ouverture>100.0</ouverture><haut>101.8</haut><bas>99.09</bas><cloture>101.44</cloture></ligne>
+  <ligne><seance>S02</seance><ouverture>101.44</ouverture><haut>103.36</haut><bas>97.55</bas><cloture>99.34</cloture></ligne>
+  <ligne><seance>S03</seance><ouverture>99.34</ouverture><haut>103.41</haut><bas>98.11</bas><cloture>102.92</cloture></ligne>
+  <ligne><seance>S04</seance><ouverture>102.92</ouverture><haut>103.7</haut><bas>97.76</bas><cloture>99.17</cloture></ligne>
+  <ligne><seance>S05</seance><ouverture>99.17</ouverture><haut>99.91</haut><bas>93.67</bas><cloture>95.4</cloture></ligne>
+  <ligne><seance>S06</seance><ouverture>95.4</ouverture><haut>96.81</haut><bas>93.8</bas><cloture>96.03</cloture></ligne>
+  <ligne><seance>S07</seance><ouverture>96.03</ouverture><haut>99.22</haut><bas>93.96</bas><cloture>98.91</cloture></ligne>
+  <ligne><seance>S08</seance><ouverture>98.91</ouverture><haut>101.89</haut><bas>98.27</bas><cloture>100.84</cloture></ligne>
+  <ligne><seance>S09</seance><ouverture>100.84</ouverture><haut>106.02</haut><bas>100.34</bas><cloture>104.98</cloture></ligne>
+  <ligne><seance>S10</seance><ouverture>104.98</ouverture><haut>107.14</haut><bas>100.17</bas><cloture>101.8</cloture></ligne>
+  <ligne><seance>S11</seance><ouverture>101.8</ouverture><haut>106.57</haut><bas>100.32</bas><cloture>104.66</cloture></ligne>
+  <ligne><seance>S12</seance><ouverture>104.66</ouverture><haut>110.06</haut><bas>103.15</bas><cloture>108.93</cloture></ligne>
+  <ligne><seance>S13</seance><ouverture>108.93</ouverture><haut>113.64</haut><bas>106.73</bas><cloture>111.98</cloture></ligne>
+  <ligne><seance>S14</seance><ouverture>111.98</ouverture><haut>114.74</haut><bas>111.58</bas><cloture>112.89</cloture></ligne>
+  <ligne><seance>S15</seance><ouverture>112.89</ouverture><haut>113.83</haut><bas>110.35</bas><cloture>110.83</cloture></ligne>
+</donnees>

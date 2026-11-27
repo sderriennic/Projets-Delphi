@@ -1,0 +1,11 @@
+[
+  {"source": "Écoles", "cible": "Licence", "valeur": 400},
+  {"source": "Écoles", "cible": "BTS", "valeur": 250},
+  {"source": "Licence", "cible": "Master", "valeur": 220},
+  {"source": "Licence", "cible": "Emploi", "valeur": 150},
+  {"source": "BTS", "cible": "Emploi", "valeur": 190},
+  {"source": "BTS", "cible": "Licence pro", "valeur": 60},
+  {"source": "Master", "cible": "Emploi", "valeur": 180},
+  {"source": "Master", "cible": "Doctorat", "valeur": 30},
+  {"source": "Licence pro", "cible": "Emploi", "valeur": 55}
+]

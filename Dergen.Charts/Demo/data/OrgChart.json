@@ -1,0 +1,41 @@
+{
+  "nom": "Direction générale",
+  "enfants": [
+    {
+      "nom": "Finance",
+      "enfants": [
+        {
+          "nom": "Comptabilité"
+        },
+        {
+          "nom": "Contrôle de gestion"
+        }
+      ]
+    },
+    {
+      "nom": "Technique",
+      "enfants": [
+        {
+          "nom": "Développement"
+        },
+        {
+          "nom": "Infrastructure"
+        },
+        {
+          "nom": "Support"
+        }
+      ]
+    },
+    {
+      "nom": "Commercial",
+      "enfants": [
+        {
+          "nom": "France"
+        },
+        {
+          "nom": "Export"
+        }
+      ]
+    }
+  ]
+}

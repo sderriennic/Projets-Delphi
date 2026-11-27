@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne objectif="Ventes" avancement="82"/>
+  <ligne objectif="Marketing" avancement="68"/>
+  <ligne objectif="Support" avancement="54"/>
+  <ligne objectif="R&amp;D" avancement="41"/>
+  <ligne objectif="Qualité" avancement="27"/>
+</donnees>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<donnees>
+  <ligne><cause>Mauvais réglage</cause><incidents>128</incidents></ligne>
+  <ligne><cause>Panne capteur</cause><incidents>74</incidents></ligne>
+  <ligne><cause>Erreur de saisie</cause><incidents>45</incidents></ligne>
+  <ligne><cause>Usure outil</cause><incidents>31</incidents></ligne>
+  <ligne><cause>Coupure réseau</cause><incidents>19</incidents></ligne>
+  <ligne><cause>Poussière</cause><incidents>11</incidents></ligne>
+  <ligne><cause>Autres</cause><incidents>9</incidents></ligne>
+</donnees>

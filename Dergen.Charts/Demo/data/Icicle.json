@@ -1,0 +1,52 @@
+{
+  "nom": "Disque",
+  "enfants": [
+    {
+      "nom": "Documents",
+      "enfants": [
+        {
+          "nom": "Rapports",
+          "valeur": 12
+        },
+        {
+          "nom": "Tableurs",
+          "valeur": 8
+        },
+        {
+          "nom": "Archives",
+          "valeur": 25
+        }
+      ]
+    },
+    {
+      "nom": "Médias",
+      "enfants": [
+        {
+          "nom": "Photos",
+          "valeur": 60
+        },
+        {
+          "nom": "Vidéos",
+          "valeur": 140
+        },
+        {
+          "nom": "Musique",
+          "valeur": 35
+        }
+      ]
+    },
+    {
+      "nom": "Système",
+      "enfants": [
+        {
+          "nom": "Programmes",
+          "valeur": 55
+        },
+        {
+          "nom": "Données",
+          "valeur": 20
+        }
+      ]
+    }
+  ]
+}

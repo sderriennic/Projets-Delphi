@@ -1,0 +1,13 @@
+﻿id,parent,nom,valeur
+1,,Disque,
+2,1,Documents,
+3,2,Rapports,12
+4,2,Tableurs,8
+5,2,Archives,25
+6,1,Médias,
+7,6,Photos,60
+8,6,Vidéos,140
+9,6,Musique,35
+10,1,Système,
+11,10,Programmes,55
+12,10,Données,20

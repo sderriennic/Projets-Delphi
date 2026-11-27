@@ -1,0 +1,20 @@
+﻿id;parent;nom
+1;;Site web
+2;1;Contenu
+3;2;Textes
+4;2;Images
+5;2;Vidéos
+6;1;Technique
+7;6;Frontend
+8;6;Backend
+9;6;Hébergement
+10;1;Marketing
+11;10;SEO
+12;10;Réseaux
+13;10;Newsletter
+14;1;Équipe
+15;14;Design
+16;14;Développement
+17;1;Budget
+18;17;Licences
+19;17;Prestataires

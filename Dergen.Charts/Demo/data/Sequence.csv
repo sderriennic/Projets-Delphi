@@ -1,0 +1,7 @@
+﻿source;cible;valeur
+Client;Serveur;1
+Serveur;Base;1
+Base;Serveur;0
+Serveur;Cache;1
+Cache;Serveur;0
+Serveur;Client;0

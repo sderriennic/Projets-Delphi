@@ -1,0 +1,19 @@
+﻿package Dergen.Chart.Design;
+
+{$DESCRIPTION 'Dergen Charts - composants graphiques VCL (designtime) - v1.0'}
+{$DESIGNONLY}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  designide,
+  dbrtl,
+  FireDAC,
+  Dergen.Chart.Runtime,
+  Dergen.Chart.FireDAC;
+
+contains
+  Dergen.Chart.Register in 'Sources\Dergen.Chart.Register.pas';
+
+end.

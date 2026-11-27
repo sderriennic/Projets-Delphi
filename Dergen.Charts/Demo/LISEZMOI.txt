@@ -1,0 +1,17 @@
+Dossier demo_Delphi : fichiers lus par la démo Dergen Charts (scénarios "Web JSON - ..." et "Web XML - ...")
+
+A déposer sur le site, dans le dossier  https://www.derriennic.fr/demo_Delphi/
+(adresse définie par la constante DemoWebBase dans Demo\Dergen.Chart.Demo.Files.pas ;
+ l'adresse complète reste modifiable dans la démo, zone "source").
+
+Fichiers attendus (encodage UTF-8) :
+  ventes.json   tableau d'objets {pays, ca}                    -> Lollipop
+  arbre.json    arbre imbriqué {nom, valeur, enfants[]}        -> Treemap, Sunburst   (ChildrenField = enfants)
+  ventes.xml    <ventes><vente pays=".." ca=".."/>...          -> Lollipop            (RecordsPath = ventes/vente)
+  flux.xml      <flux><lien><source/><cible/><valeur/></lien>  -> Sankey
+  arbre.xml     <n nom=".." valeur=".."><n .../></n>           -> Treemap             (Nested = True)
+
+Remarques :
+  - le serveur doit renvoyer les fichiers en accès direct (GET), sans authentification ;
+  - HTTPS : certificat valide requis (THTTPClient de Windows) ;
+  - ces fichiers sont identiques à ceux de Demo\data\ (lecture locale).
