@@ -1,4 +1,8 @@
-﻿# Dergen Charts (VCL, Delphi 10.2+)
+# Dergen Charts (VCL, Delphi 10.2+)
+
+<video src="Dergen.Chart.mp4" controls width="100%">
+  Votre visionneuse ne gère pas la balise vidéo : <a href="Dergen.Chart.mp4">télécharger Dergen.Chart.mp4</a>.
+</video>
 
 69 composants graphiques, 5 moteurs (`RenderStyle` : GDIPlus / GDI (canvas VCL) / OpenGL / Direct2D / Vulkan expérimental ; `RenderEngine` donne le moteur réellement utilisé, avec repli GDI+), aucune bibliothèque externe.
 
