@@ -1,4 +1,4 @@
-# Dergen Charts (VCL, Delphi 10.2+)
+# Dergen Charts (VCL, Delphi 10.2 minimum, pas testé davec des versions antérieurs)
 
 <video src="Dergen.Chart.mp4" controls width="100%">
   Votre visionneuse ne gère pas la balise vidéo : <a href="Dergen.Chart.mp4">télécharger Dergen.Chart.mp4</a>.

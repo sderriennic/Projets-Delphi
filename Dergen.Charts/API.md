@@ -1,4 +1,4 @@
-﻿# Tableau d'API (genere par gen_api_table.py)
+﻿# Tableau d'API
 
 | Composant | Unité | Base | AddItem | AddData (éléments) | AddLink | Orientation |
 |---|---|---|---|---|---|---|
